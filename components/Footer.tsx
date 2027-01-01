@@ -17,17 +17,11 @@ export default function Footer() {
 
           {/* Social Links */}
           <div className="flex gap-6 text-xl text-muted">
-            <a href="#" className="hover:text-foreground transition">
+            <a href="https://www.instagram.com/avinashlinga_1547" className="hover:text-foreground transition">
               <FontAwesomeIcon icon={faInstagram} />
             </a>
-            <a href="#" className="hover:text-foreground transition">
-              <FontAwesomeIcon icon={faFacebook} />
-            </a>
-            <a href="#" className="hover:text-foreground transition">
+            <a href="https://www.linkedin.com/in/avinash-linga-755205231/" className="hover:text-foreground transition">
               <FontAwesomeIcon icon={faLinkedin} />
-            </a>
-            <a href="#" className="hover:text-foreground transition">
-              <FontAwesomeIcon icon={faYoutube} />
             </a>
           </div>
 
